@@ -26,6 +26,7 @@
 * Add Walmart and other pharmacy support if possible
 
 ### Frontend
+* Add deployment stage to support Prod
 * Add some basic styles. Maybe with [Tailwind](https://tailwindcss.com)
 * Add copy setting expectations
 * * What happens next
